@@ -1,0 +1,49 @@
+class State {
+int idS [K],
+int posX,
+int posY,
+int posZ,
+int timestamp
+}1
+class Session {
+int idSS [K],
+string endingTime,
+string startingTime
+}1
+class Player {
+int idP [K],
+string name,
+string flags,
+int isAdmin
+}1
+class Server {
+string ip,
+int idV [K],
+string name
+}1
+REL captures: State[5], Session[1];
+
+REL handles: Session[2000], Server[1];
+
+REL owns: Session[4], Player[1];
+
+--Q1
+SELECT Player.idP, Player.name, Player.flags, Player.isAdmin, Session.idSS, Session.endingTime, Session.startingTime, Server.ip, Server.idV, Server.name, State.idS, State.posX, State.posY, State.posZ, State.timestamp
+FROM Player.owns.Session, Session.handles.Server, Session.captures.State
+WHERE Player.idP = ? AND Server.idV = ?; 1
+
+--Q2
+SELECT Server.ip, Server.idV, Server.name, Session.idSS, Session.endingTime, Session.startingTime, Player.idP, Player.name, Player.flags, Player.isAdmin, State.idS, State.posX, State.posY, State.posZ, State.timestamp
+FROM Server.handles.Session, Session.owns.Player, Session.captures.State
+WHERE Server.idV = ? AND Player.isAdmin = ?; 1
+
+--Q3
+SELECT Server.ip, Server.idV, Server.name
+FROM Server
+WHERE Server.idV = ?; 1
+
+--Q5
+SELECT Player.idP, Player.name, Player.flags, Player.isAdmin, Session.idSS, Session.endingTime, Session.startingTime
+FROM Player.owns.Session
+WHERE Player.idP = ?; 1
+

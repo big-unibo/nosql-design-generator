@@ -1,0 +1,8 @@
+ChenGen incorporates QueryPathGraph by Liu Chen, Ali Davoudian and Mengchi Liu.
+Upstream source and Apache License 2.0:
+https://github.com/dollychan/QueryPathGraph-master
+Paper: https://doi.org/10.1016/j.datak.2022.102089
+
+The accompanying license covers the QueryPathGraph sources. This distribution uses the revision integrated in the experimental code.
+QPGRunner was adapted to accept a workload and export the aggregation trees.
+EAC and OnlineStore inputs are adapted from the case studies of Chen et al.

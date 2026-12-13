@@ -1,0 +1,92 @@
+-- Generated from domain_onlinestore.py; use onlinestore_inputs.py to refresh.
+class Customer {
+    string idC [K],
+    string name,
+    string country
+}1
+class Order {
+    string idO [K],
+    date date,
+    float totalPrice,
+    date deliveryDate,
+    int idC,
+    int idR,
+    int idY
+}1
+class Item {
+    string idI [K],
+    int quantity,
+    string idO,
+    string idP
+}1
+class Product {
+    string idP [K],
+    float price,
+    string description,
+    string idS,
+    string idT
+}1
+class Carrier {
+    string idR [K],
+    string name,
+    string contacts
+}1
+class Payment {
+    string idY [K],
+    date paymentDate
+}1
+class Supplier {
+    string idS [K],
+    string name,
+    string contacts
+}1
+class Category {
+    string idT [K],
+    string description,
+    string type
+}1
+-- requests: Python mean=34.36, max=61.0; Chen uses round-half-up(mean).
+REL requests: Customer[1], Order[34];
+-- consists_of: Python mean=1.6, max=11.0; Chen uses round-half-up(mean).
+REL consists_of: Order[1], Item[2];
+-- commits: Python mean=1.0, max=1.0; Chen uses round-half-up(mean).
+REL commits: Payment[1], Order[1];
+-- delivers: Python mean=69621.9, max=69978.0; Chen uses round-half-up(mean).
+REL delivers: Carrier[1], Order[69622];
+-- references: Python mean=1987.9, max=2132.0; Chen uses round-half-up(mean).
+REL references: Product[1], Item[1988];
+-- catalogues: Python mean=14.8, max=23.0; Chen uses round-half-up(mean).
+REL catalogues: Category[1], Product[15];
+-- furnishes: Python mean=5.5, max=12.0; Chen uses round-half-up(mean).
+REL furnishes: Supplier[1], Product[6];
+
+--Q1
+SELECT Order.idO, Order.date, Order.totalPrice, Order.deliveryDate, Order.idC, Order.idR, Order.idY, Item.idI, Item.quantity, Item.idO, Item.idP, Product.idP, Product.price, Product.description, Product.idS, Product.idT, Customer.idC, Customer.name, Customer.country
+FROM Order.consists_of.Item.references.Product, Order.requests.Customer
+WHERE Order.idO = ?; 15
+
+--Q2
+SELECT Order.idO, Order.date, Order.totalPrice, Order.deliveryDate, Order.idC, Order.idR, Order.idY, Payment.idY, Payment.paymentDate, Customer.idC, Customer.name, Customer.country
+FROM Order.commits.Payment, Order.requests.Customer
+WHERE Order.idO = ?; 9
+
+--Q3
+SELECT Customer.idC, Customer.name, Customer.country, Order.idO, Order.date, Order.totalPrice, Order.deliveryDate, Order.idC, Order.idR, Order.idY, Carrier.idR, Carrier.name, Carrier.contacts
+FROM Customer.requests.Order.delivers.Carrier
+WHERE Customer.idC = ?; 4.5
+
+--Q4
+SELECT Customer.idC, Customer.name, Customer.country, Order.idO, Order.date, Order.totalPrice, Order.deliveryDate, Order.idC, Order.idR, Order.idY, Payment.idY, Payment.paymentDate
+FROM Customer.requests.Order.commits.Payment
+WHERE Customer.idC = ?; 3
+
+--Q5
+SELECT Product.idP, Product.price, Product.description, Product.idS, Product.idT, Item.idI, Item.quantity, Item.idO, Item.idP, Order.idO, Order.date, Order.totalPrice, Order.deliveryDate, Order.idC, Order.idR, Order.idY
+FROM Product.references.Item.consists_of.Order
+WHERE Product.idP = ?; 1
+
+--Q6
+SELECT Supplier.idS, Supplier.name, Supplier.contacts, Product.idP, Product.price, Product.description, Product.idS, Product.idT, Category.idT, Category.description, Category.type
+FROM Supplier.furnishes.Product.catalogues.Category
+WHERE Supplier.idS = ?; 1
+

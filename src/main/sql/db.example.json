@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "port": 5432,
+  "dbname": "nosql_design",
+  "user": "postgres",
+  "password": "replace-me"
+}

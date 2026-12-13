@@ -1,0 +1,1133 @@
+[
+  {
+    "case": "eac",
+    "reads": [
+      1,
+      2,
+      3
+    ],
+    "exh": {
+      "cm2": {
+        "states": 3377,
+        "plans": 278,
+        "schemas": 173
+      },
+      "chenmod": {
+        "states": 3377,
+        "plans": 278,
+        "schemas": 173
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 633,
+          "plans": 19,
+          "schemas": 14,
+          "optimum": 0.19112222599833334
+        },
+        "read": {
+          "states": 2287,
+          "plans": 121,
+          "schemas": 93,
+          "optimum": 12.401720848720835
+        },
+        "write": {
+          "states": 1075,
+          "plans": 50,
+          "schemas": 38,
+          "optimum": 1.8384668716883337
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 1108,
+          "plans": 35,
+          "schemas": 27,
+          "optimum": 10.0
+        },
+        "read": {
+          "states": 1236,
+          "plans": 46,
+          "schemas": 33,
+          "optimum": 3000007.0
+        },
+        "write": {
+          "states": 1181,
+          "plans": 46,
+          "schemas": 37,
+          "optimum": 402007.0
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 10.0,
+        "chengen": 10.0
+      },
+      "read": {
+        "optimum": 3000007.0,
+        "chengen": 3000007.0
+      },
+      "write": {
+        "optimum": 402007.0,
+        "chengen": 402007.0
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.191122225998333,
+        "near": 1
+      },
+      "chenmod": {
+        "optimum": 10.0,
+        "near": 1
+      }
+    }
+  },
+  {
+    "case": "eac",
+    "reads": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "exh": {
+      "cm2": {
+        "states": 7354,
+        "plans": 674,
+        "schemas": 277
+      },
+      "chenmod": {
+        "states": 7354,
+        "plans": 674,
+        "schemas": 277
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 873,
+          "plans": 24,
+          "schemas": 18,
+          "optimum": 0.19113889270083334
+        },
+        "read": {
+          "states": 4029,
+          "plans": 172,
+          "schemas": 105,
+          "optimum": 13.413512727357583
+        },
+        "write": {
+          "states": 1584,
+          "plans": 62,
+          "schemas": 40,
+          "optimum": 1.8384683716883337
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 1932,
+          "plans": 57,
+          "schemas": 40,
+          "optimum": 14.0
+        },
+        "read": {
+          "states": 2046,
+          "plans": 66,
+          "schemas": 44,
+          "optimum": 4002010.0
+        },
+        "write": {
+          "states": 1709,
+          "plans": 56,
+          "schemas": 43,
+          "optimum": 402008.0
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 13.0,
+        "chengen": 13.0
+      },
+      "read": {
+        "optimum": 4000009.0,
+        "chengen": 4000009.0
+      },
+      "write": {
+        "optimum": 402008.0,
+        "chengen": 502008.0
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.191138892700833,
+        "near": 1
+      },
+      "chenmod": {
+        "optimum": 14.0,
+        "near": 1
+      }
+    }
+  },
+  {
+    "case": "eac",
+    "reads": [
+      1,
+      2,
+      5
+    ],
+    "exh": {
+      "cm2": {
+        "states": 5412,
+        "plans": 510,
+        "schemas": 263
+      },
+      "chenmod": {
+        "states": 5412,
+        "plans": 510,
+        "schemas": 263
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 726,
+          "plans": 16,
+          "schemas": 14,
+          "optimum": 0.1911331623975
+        },
+        "read": {
+          "states": 2859,
+          "plans": 105,
+          "schemas": 80,
+          "optimum": 7.68320939402425
+        },
+        "write": {
+          "states": 1285,
+          "plans": 46,
+          "schemas": 35,
+          "optimum": 1.8384676216883336
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 1577,
+          "plans": 42,
+          "schemas": 32,
+          "optimum": 13.0
+        },
+        "read": {
+          "states": 1593,
+          "plans": 44,
+          "schemas": 36,
+          "optimum": 3002010.0
+        },
+        "write": {
+          "states": 1414,
+          "plans": 42,
+          "schemas": 36,
+          "optimum": 402007.0
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 12.0,
+        "chengen": 12.0
+      },
+      "read": {
+        "optimum": 3000009.0,
+        "chengen": 3000009.0
+      },
+      "write": {
+        "optimum": 402007.0,
+        "chengen": 502007.0
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.1911331623975,
+        "near": 1
+      },
+      "chenmod": {
+        "optimum": 13.0,
+        "near": 1
+      }
+    }
+  },
+  {
+    "case": "eac",
+    "reads": [
+      1,
+      3,
+      5
+    ],
+    "exh": {
+      "cm2": {
+        "states": 1013,
+        "plans": 86,
+        "schemas": 67
+      },
+      "chenmod": {
+        "states": 1013,
+        "plans": 86,
+        "schemas": 67
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 388,
+          "plans": 13,
+          "schemas": 13,
+          "optimum": 0.19113316239333333
+        },
+        "read": {
+          "states": 631,
+          "plans": 30,
+          "schemas": 28,
+          "optimum": 2.51195314738675
+        },
+        "write": {
+          "states": 595,
+          "plans": 29,
+          "schemas": 28,
+          "optimum": 1.8384339583333336
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 645,
+          "plans": 28,
+          "schemas": 27,
+          "optimum": 11.0
+        },
+        "read": {
+          "states": 686,
+          "plans": 31,
+          "schemas": 29,
+          "optimum": 3002004.0
+        },
+        "write": {
+          "states": 616,
+          "plans": 28,
+          "schemas": 27,
+          "optimum": 400007.0
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 11.0,
+        "chengen": 12.0
+      },
+      "read": {
+        "optimum": 3000009.0,
+        "chengen": 3000009.0
+      },
+      "write": {
+        "optimum": 400007.0,
+        "chengen": 500007.0
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.191133162393333,
+        "near": 1
+      },
+      "chenmod": {
+        "optimum": 11.0,
+        "near": 1
+      }
+    }
+  },
+  {
+    "case": "eac",
+    "reads": [
+      2,
+      3,
+      5
+    ],
+    "exh": {
+      "cm2": {
+        "states": 1047,
+        "plans": 91,
+        "schemas": 73
+      },
+      "chenmod": {
+        "states": 1047,
+        "plans": 91,
+        "schemas": 73
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 396,
+          "plans": 13,
+          "schemas": 13,
+          "optimum": 0.19113814270083335
+        },
+        "read": {
+          "states": 740,
+          "plans": 36,
+          "schemas": 33,
+          "optimum": 12.505415261220834
+        },
+        "write": {
+          "states": 544,
+          "plans": 24,
+          "schemas": 23,
+          "optimum": 1.8384661216883336
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 589,
+          "plans": 24,
+          "schemas": 23,
+          "optimum": 12.0
+        },
+        "read": {
+          "states": 589,
+          "plans": 24,
+          "schemas": 23,
+          "optimum": 3000009.0
+        },
+        "write": {
+          "states": 580,
+          "plans": 25,
+          "schemas": 24,
+          "optimum": 402003.0
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 12.0,
+        "chengen": 12.0
+      },
+      "read": {
+        "optimum": 3000009.0,
+        "chengen": 3000009.0
+      },
+      "write": {
+        "optimum": 402003.0,
+        "chengen": 502003.0
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.191138142700833,
+        "near": 1
+      },
+      "chenmod": {
+        "optimum": 12.0,
+        "near": 1
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 2192199,
+        "plans": 112884,
+        "schemas": 20969
+      },
+      "chenmod": {
+        "states": 2192199,
+        "plans": 112884,
+        "schemas": 20969
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 48220,
+          "plans": 859,
+          "schemas": 391,
+          "optimum": 0.0472435705265081
+        },
+        "read": {
+          "states": 96065,
+          "plans": 634,
+          "schemas": 426,
+          "optimum": 24.906162193373824
+        },
+        "write": {
+          "states": 102844,
+          "plans": 2103,
+          "schemas": 857,
+          "optimum": 2.5266444275929167
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 321320,
+          "plans": 2998,
+          "schemas": 1369,
+          "optimum": 229.5
+        },
+        "read": {
+          "states": 79248,
+          "plans": 504,
+          "schemas": 340,
+          "optimum": 32571631.0
+        },
+        "write": {
+          "states": 180540,
+          "plans": 4166,
+          "schemas": 1201,
+          "optimum": 800221.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 229.5,
+        "chengen": 256.5
+      },
+      "read": {
+        "optimum": 32571631.0,
+        "chengen": 32571667.0
+      },
+      "write": {
+        "optimum": 800221.5,
+        "chengen": 1100245.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472435705265081,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 229.5,
+        "near": 69
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 8455702,
+        "plans": 652299,
+        "schemas": 53934
+      },
+      "chenmod": {
+        "states": 8455702,
+        "plans": 652299,
+        "schemas": 53934
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 83548,
+          "plans": 2307,
+          "schemas": 782,
+          "optimum": 0.0472587622045581
+        },
+        "read": {
+          "states": 153714,
+          "plans": 1930,
+          "schemas": 1069,
+          "optimum": 24.438244761837403
+        },
+        "write": {
+          "states": 191902,
+          "plans": 5788,
+          "schemas": 1847,
+          "optimum": 2.5266533449298896
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 655085,
+          "plans": 6995,
+          "schemas": 2682,
+          "optimum": 229.5
+        },
+        "read": {
+          "states": 131788,
+          "plans": 1209,
+          "schemas": 714,
+          "optimum": 30571634.0
+        },
+        "write": {
+          "states": 341479,
+          "plans": 11342,
+          "schemas": 2269,
+          "optimum": 802207.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 229.5,
+        "chengen": 256.5
+      },
+      "read": {
+        "optimum": 30571634.0,
+        "chengen": 30571670.0
+      },
+      "write": {
+        "optimum": 802207.5,
+        "chengen": 1102231.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472587622045581,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 229.5,
+        "near": 120
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 468383,
+        "plans": 22434,
+        "schemas": 9068
+      },
+      "chenmod": {
+        "states": 468383,
+        "plans": 22434,
+        "schemas": 9068
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 30886,
+          "plans": 599,
+          "schemas": 359,
+          "optimum": 0.047241320526508104
+        },
+        "read": {
+          "states": 48863,
+          "plans": 396,
+          "schemas": 318,
+          "optimum": 22.656162193373824
+        },
+        "write": {
+          "states": 57564,
+          "plans": 1295,
+          "schemas": 758,
+          "optimum": 2.5266399275929166
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 183124,
+          "plans": 2300,
+          "schemas": 1357,
+          "optimum": 226.5
+        },
+        "read": {
+          "states": 38528,
+          "plans": 261,
+          "schemas": 217,
+          "optimum": 29571631.0
+        },
+        "write": {
+          "states": 84348,
+          "plans": 1525,
+          "schemas": 928,
+          "optimum": 800218.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 226.5,
+        "chengen": 252.5
+      },
+      "read": {
+        "optimum": 29571631.0,
+        "chengen": 29571666.0
+      },
+      "write": {
+        "optimum": 800218.5,
+        "chengen": 1000242.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472413205265081,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 226.5,
+        "near": 88
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 9043590,
+        "plans": 701745,
+        "schemas": 49146
+      },
+      "chenmod": {
+        "states": 9043590,
+        "plans": 701745,
+        "schemas": 49146
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 75537,
+          "plans": 1933,
+          "schemas": 657,
+          "optimum": 0.0472542622045581
+        },
+        "read": {
+          "states": 117269,
+          "plans": 1504,
+          "schemas": 867,
+          "optimum": 19.938244761837403
+        },
+        "write": {
+          "states": 142084,
+          "plans": 4659,
+          "schemas": 1233,
+          "optimum": 2.5266443449298897
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 225404,
+          "plans": 2874,
+          "schemas": 996,
+          "optimum": 223.5
+        },
+        "read": {
+          "states": 71245,
+          "plans": 659,
+          "schemas": 442,
+          "optimum": 24571634.0
+        },
+        "write": {
+          "states": 426852,
+          "plans": 18284,
+          "schemas": 1802,
+          "optimum": 802201.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 223.5,
+        "chengen": 241.5
+      },
+      "read": {
+        "optimum": 24571634.0,
+        "chengen": 24571670.0
+      },
+      "write": {
+        "optimum": 802201.5,
+        "chengen": 1102216.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472542622045581,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 223.5,
+        "near": 82
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 458904,
+        "plans": 22208,
+        "schemas": 8454
+      },
+      "chenmod": {
+        "states": 458904,
+        "plans": 22208,
+        "schemas": 8454
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 28859,
+          "plans": 468,
+          "schemas": 305,
+          "optimum": 0.0472368205265081
+        },
+        "read": {
+          "states": 42516,
+          "plans": 300,
+          "schemas": 248,
+          "optimum": 18.156162193373824
+        },
+        "write": {
+          "states": 47656,
+          "plans": 823,
+          "schemas": 487,
+          "optimum": 2.5266309275929166
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 88708,
+          "plans": 693,
+          "schemas": 496,
+          "optimum": 220.5
+        },
+        "read": {
+          "states": 34039,
+          "plans": 217,
+          "schemas": 183,
+          "optimum": 23571631.0
+        },
+        "write": {
+          "states": 77983,
+          "plans": 1394,
+          "schemas": 636,
+          "optimum": 800212.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 220.5,
+        "chengen": 237.5
+      },
+      "read": {
+        "optimum": 23571631.0,
+        "chengen": 23571666.0
+      },
+      "write": {
+        "optimum": 800212.5,
+        "chengen": 1000227.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472368205265081,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 220.5,
+        "near": 48
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 1627474,
+        "plans": 86572,
+        "schemas": 14761
+      },
+      "chenmod": {
+        "states": 1627474,
+        "plans": 86572,
+        "schemas": 14761
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 36854,
+          "plans": 588,
+          "schemas": 302,
+          "optimum": 0.04723840813937046
+        },
+        "read": {
+          "states": 92047,
+          "plans": 1064,
+          "schemas": 656,
+          "optimum": 15.347577481933728
+        },
+        "write": {
+          "states": 117699,
+          "plans": 2379,
+          "schemas": 925,
+          "optimum": 2.5266240949298897
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 141980,
+          "plans": 1740,
+          "schemas": 879,
+          "optimum": 187.5
+        },
+        "read": {
+          "states": 72519,
+          "plans": 627,
+          "schemas": 430,
+          "optimum": 18569645.0
+        },
+        "write": {
+          "states": 256144,
+          "plans": 7187,
+          "schemas": 1274,
+          "optimum": 802165.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 187.5,
+        "chengen": 199.5
+      },
+      "read": {
+        "optimum": 18569645.0,
+        "chengen": 18569682.0
+      },
+      "write": {
+        "optimum": 802165.5,
+        "chengen": 1102174.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472384081393705,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 187.5,
+        "near": 21
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 299701,
+        "plans": 16200,
+        "schemas": 6568
+      },
+      "chenmod": {
+        "states": 299701,
+        "plans": 16200,
+        "schemas": 6568
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 19609,
+          "plans": 321,
+          "schemas": 256,
+          "optimum": 0.04723615813937047
+        },
+        "read": {
+          "states": 40275,
+          "plans": 544,
+          "schemas": 476,
+          "optimum": 13.097577481933728
+        },
+        "write": {
+          "states": 51830,
+          "plans": 995,
+          "schemas": 722,
+          "optimum": 2.52661959492989
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 69507,
+          "plans": 1014,
+          "schemas": 779,
+          "optimum": 184.5
+        },
+        "read": {
+          "states": 35170,
+          "plans": 395,
+          "schemas": 374,
+          "optimum": 15569645.0
+        },
+        "write": {
+          "states": 72199,
+          "plans": 1630,
+          "schemas": 849,
+          "optimum": 802162.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 184.5,
+        "chengen": 195.5
+      },
+      "read": {
+        "optimum": 15569645.0,
+        "chengen": 15569681.0
+      },
+      "write": {
+        "optimum": 802162.5,
+        "chengen": 1002171.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472361581393705,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 184.5,
+        "near": 23
+      }
+    }
+  },
+  {
+    "case": "onlinestore",
+    "reads": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "exh": {
+      "cm2": {
+        "states": 310560,
+        "plans": 16412,
+        "schemas": 4656
+      },
+      "chenmod": {
+        "states": 310560,
+        "plans": 16412,
+        "schemas": 4656
+      }
+    },
+    "bb": {
+      "cm2": {
+        "storage": {
+          "states": 18331,
+          "plans": 291,
+          "schemas": 196,
+          "optimum": 0.04723165813937046
+        },
+        "read": {
+          "states": 34361,
+          "plans": 378,
+          "schemas": 314,
+          "optimum": 8.597577481933728
+        },
+        "write": {
+          "states": 39593,
+          "plans": 756,
+          "schemas": 453,
+          "optimum": 2.5266105949298896
+        }
+      },
+      "chenmod": {
+        "storage": {
+          "states": 34383,
+          "plans": 420,
+          "schemas": 312,
+          "optimum": 178.5
+        },
+        "read": {
+          "states": 22858,
+          "plans": 205,
+          "schemas": 183,
+          "optimum": 9569645.0
+        },
+        "write": {
+          "states": 81830,
+          "plans": 2156,
+          "schemas": 714,
+          "optimum": 802156.5
+        }
+      }
+    },
+    "chengen": {
+      "storage": {
+        "optimum": 178.5,
+        "chengen": 179.5
+      },
+      "read": {
+        "optimum": 9569645.0,
+        "chengen": 9569646.0
+      },
+      "write": {
+        "optimum": 802156.5,
+        "chengen": 1002156.5
+      }
+    },
+    "storage_cohorts": {
+      "cm2": {
+        "optimum": 0.0472316581393705,
+        "near": 4
+      },
+      "chenmod": {
+        "optimum": 178.5,
+        "near": 18
+      }
+    }
+  }
+]
